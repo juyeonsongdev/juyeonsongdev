@@ -49,3 +49,4 @@ Seven skills that turn a meeting recording into minutes, follow-ups and feedback
 ## Connect
 
 [juyeonsong.dev](https://juyeonsong.dev) · [Instagram](https://www.instagram.com/juyeonsongdev/) · [X](https://x.com/juyeonsongdev)
+ · [Threads](https://www.threads.com/@juyeonsongdev) · [TikTok](https://www.tiktok.com/@juyeonsongdev) · [LinkedIn](https://www.linkedin.com/in/juyeonsongdev/)
