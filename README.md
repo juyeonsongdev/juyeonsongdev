@@ -1,40 +1,18 @@
 # Juyeon Song
 
-**Tuning vibe coders into Forward Deployed Engineers.**
+**Tuning Vibe Coder to System Builder.**
 
 ## About Me
 
-Forward Deployed Engineer at ZIBIS. I go into a team's daily work, find the steps people still do by hand, and replace them with a system they actually use. Before this I did B2B sales and ran my own design service business.
+Product Designer at ZIBIS. I go into a team's daily work, find the steps people still do by hand, and design a system they actually use. Before this I did B2B sales and ran my own design service business.
 
 - **ZIBIS purchasing and logistics ERP** · built in 4 months (about 688 hours). One large account's daily processing went from 115 minutes to 13. It then went to an outside client as a paid contract.
-- **Life ERP** · the system I run my goals, money and job search on. About 2,500 commits in 32 days, every guardrail added after something broke.
-- **Claude Code skills** · I turn the work I repeat into skills, run them on real meetings, and fix what breaks.
-## Meeting skills for Claude Code
 
-Seven skills that turn a meeting recording into minutes, follow-ups and feedback, with every judgement quoted from the transcript.
+## For Sale
 
-| Skill | What it does |
+| Product | |
 |---|---|
-| `transcribe-ko` | Transcribes on your laptop (faster-whisper). Converts .vtt · .srt · .json transcripts to one format |
-| `meeting-minutes` | Decisions only when the other side agreed, in the recording. Facts with timestamps |
-| `meeting-prep-fit` | Before: what must be settled and by whom. After: hit · partial · missed · new |
-| `meeting-followup` | Promised · to receive · undecided. No date in the audio means TBD |
-| `speaking-delivery` | Monologue, fillers, hedging and over-promising per 100 words, with the sentence you could have said |
-| `fde-check` | Seven Forward Deployed Engineer checks. Shown · not shown · no chance. No score |
-| `meeting-debrief` | Runs the five in order and writes a three-line summary on top |
-
-| What's inside | |
-|---|---|
-| 7 skills | One per question, usable alone |
-| 2 scripts | `transcript_stats.py` · `normalize.py` (standard library) |
-| Examples | A fictional customer call and its full debrief |
-| Evals | Test prompts per skill |
-
-## Other Projects
-
-| Project | |
-|---|---|
-| [uimotion](https://uimotion.app) | UI motion effects library |
+| [UImotion](https://uimotion.app) | See each UI motion play, copy its prompt, paste it into Cursor or Claude Code. From $8 |
 
 ## Tech Stack
 
